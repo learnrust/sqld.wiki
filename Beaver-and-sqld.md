@@ -1,2 +1,8 @@
+- Download and install.
 - Beaver is using sqlite-jdbc.jar
 ![image](https://user-images.githubusercontent.com/378638/213491695-af82628b-b448-40c2-80a3-8fb5da6d1879.png)
+- sqld testing
+   - http:
+   - pgsql
+   - TBC
+- End
